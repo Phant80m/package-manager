@@ -1,0 +1,19 @@
+[package]
+name = "package_manager"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.86"
+distance = "0.4.0"
+flate2 = "1.0.30"
+indicatif = "0.17.8"
+levenshtein = "1.0.5"
+miette = { version = "7.2.0", features = ["fancy"] }
+owo-colors = "4.0.0"
+tar = "0.4.41"
+tempfile = "3.10.1"
+term_size = "0.3.2"
+ureq = "2.10.0"
+walkdir = "2.5.0"
+xz = "0.1.0"
